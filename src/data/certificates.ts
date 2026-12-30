@@ -20,4 +20,39 @@ export type Certificate = {
   verifyUrl?: string
 }
 
-export const CERTIFICATES: Certificate[] = []
+export const CERTIFICATES: Certificate[] = [
+  {
+    title: 'Belajar Machine Learning untuk Pemula',
+    organization: 'Dicoding',
+    date: '2026-10-09',
+    image: 'dicoding-machine-learning.webp',
+    verifyUrl: 'https://www.dicoding.com/certificates/NVP7WQ7D4ZR0',
+  },
+  {
+    title: 'Belajar Dasar Cloud dan Gen AI di AWS',
+    organization: 'Dicoding',
+    date: '2026-10-03',
+    image: 'dicoding-cloud-gen-ai-aws.webp',
+    verifyUrl: 'https://www.dicoding.com/certificates/0LZ0J2KK0X65',
+  },
+  {
+    title: 'Memulai Pemrograman dengan Python',
+    organization: 'Dicoding',
+    date: '2026-09-06',
+    image: 'dicoding-python.webp',
+    verifyUrl: 'https://www.dicoding.com/certificates/MRZMV4KV3ZYQ',
+  },
+  {
+    title: 'Spec-Driven Development dengan Kiro',
+    organization: 'Dicoding',
+    date: '2026-09-03',
+    image: 'dicoding-kiro.webp',
+    verifyUrl: 'https://www.dicoding.com/certificates/N9ZO07R9YXG5',
+  },
+  {
+    title: 'AWS AI Academy 2026 — Basic & Beginner',
+    organization: 'Dicoding x AWS',
+    date: '2026-09-01',
+    image: 'aws-ai-academy-2026.webp',
+  },
+]
