@@ -22,11 +22,25 @@ export type Certificate = {
 
 export const CERTIFICATES: Certificate[] = [
   {
+    title: 'Belajar Fundamental Deep Learning',
+    organization: 'Dicoding',
+    date: '2026-11-20',
+    image: 'dicoding-deep-learning.webp',
+    verifyUrl: 'https://www.dicoding.com/certificates/1RXYDE3QMXVM',
+  },
+  {
     title: 'Belajar Machine Learning untuk Pemula',
     organization: 'Dicoding',
     date: '2026-10-09',
     image: 'dicoding-machine-learning.webp',
     verifyUrl: 'https://www.dicoding.com/certificates/NVP7WQ7D4ZR0',
+  },
+  {
+    title: 'Belajar Fundamental Generative AI',
+    organization: 'Dicoding',
+    date: '2026-10-20',
+    image: 'dicoding-generative-ai.webp',
+    verifyUrl: 'https://www.dicoding.com/certificates/72ZDM0Q9JZYW',
   },
   {
     title: 'Belajar Dasar Cloud dan Gen AI di AWS',
@@ -54,5 +68,12 @@ export const CERTIFICATES: Certificate[] = [
     organization: 'Dicoding x AWS',
     date: '2026-09-01',
     image: 'aws-ai-academy-2026.webp',
+  },
+  {
+    title: 'Belajar Dasar AI',
+    organization: 'Dicoding',
+    date: '2026-08-27',
+    image: 'dicoding-dasar-ai.webp',
+    verifyUrl: 'https://www.dicoding.com/certificates/NVP7W1E74ZR0',
   },
 ]

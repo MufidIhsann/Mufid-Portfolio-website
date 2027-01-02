@@ -112,7 +112,7 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     id: 'camp',
-    title: 'MBKM Coding Camp 2026',
+    title: 'Coding Camp 2026',
     group: 'Learning program',
     by: 'Powered by DBS Foundation with Dicoding',
     text: 'Coding camp on the AI Engineer track.',
